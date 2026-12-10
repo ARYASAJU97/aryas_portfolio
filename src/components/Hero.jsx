@@ -44,17 +44,7 @@ function Hero() {
                 Get In Touch
               </a>
 
-              {/* View Resume */}
-              <a
-                href="/AryaSajuTeacher.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hero-btn hero-btn-secondary"
-              >
-                View Resume
-              </a>
-
-            </div>
+                        </div>
           </div>
 
           {/* Right Side - Profile Image */}
